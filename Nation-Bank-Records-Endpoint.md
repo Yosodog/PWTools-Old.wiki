@@ -1,7 +1,5 @@
 # Nation Bank Records Endpoint
 
-Just like the previous Nations endpoint, the nation bank records one is very similar.
-
 To start, create an instance of PWClient and call the nationBank method with the required and optional parameters. 
 
 ```php
